@@ -2,13 +2,13 @@
 
 > **Read-only archive of released versions of blenderrus/flarum-structured-data.** Not for installation: use [Packagist](https://packagist.org/packages/blenderrus/flarum-structured-data) or the [upstream repository](https://github.com/BlenderRUS/flarum-structured-data).
 
-**0** versions archived · Latest: [`v1.0.0`](https://github.com/flarchive/blenderrus-flarum-structured-data/tree/archive/v1.0.0) · License: `MIT` · Flarum: `^2.1`
+**1** versions archived · Latest: [`v1.0.0`](https://github.com/flarchive/blenderrus-flarum-structured-data/tree/archive/v1.0.0) · License: `MIT` · Flarum: `^2.1`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `v1.0.0` | 2026-12-27 | `^2.1` | [Browse](https://github.com/flarchive/blenderrus-flarum-structured-data/tree/archive/v1.0.0) |
 
 Catalog entry: [packages/blenderrus-flarum-structured-data.json](https://github.com/flarchive/archive-index/blob/main/packages/blenderrus-flarum-structured-data.json)
 
