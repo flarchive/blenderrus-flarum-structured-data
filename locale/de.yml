@@ -1,0 +1,11 @@
+blenderrus-structured-data:
+  admin:
+    description: Ergänzt öffentlich zugängliche Forenseiten um strukturierte Daten nach Schema.org im JSON-LD-Format.
+    discussions: Diskussionen und Antworten
+    discussions_help: Enthält den vollständigen Text der öffentlichen Beiträge auf jeder Seite. Deaktiviere diese Option, wenn eine andere Erweiterung bereits strukturierte Daten für Diskussionen bereitstellt.
+    lists: Diskussionslisten
+    lists_help: Gibt Links und Titel in der Reihenfolge aus, in der Gäste sie sehen.
+    profiles: Benutzerprofile
+    profiles_help: Fügt jeder öffentlichen Profilseite Angaben zur jeweiligen Person hinzu.
+    excluded_users: Ausgeschlossene Benutzernamen
+    excluded_users_help: Trenne die Benutzernamen durch Kommas. Diskussionen, Antworten und Profile dieser Benutzer werden ausgelassen. So kannst du beispielsweise Redaktionskonten und Bots ausschließen.

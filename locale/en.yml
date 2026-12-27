@@ -1,0 +1,11 @@
+blenderrus-structured-data:
+  admin:
+    description: Adds Schema.org JSON-LD to forum pages visible to guests.
+    discussions: Discussions and replies
+    discussions_help: Include the full text of public posts on each page. Disable this if another extension already marks up discussions.
+    lists: Discussion lists
+    lists_help: List links and titles in the order shown to guests.
+    profiles: User profiles
+    profiles_help: Identify the author on each public profile page.
+    excluded_users: Excluded usernames
+    excluded_users_help: Separate usernames with commas. Omit their topics, replies and profiles. Use this for editorial accounts and bots.
